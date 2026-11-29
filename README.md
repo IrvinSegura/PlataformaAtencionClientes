@@ -33,7 +33,7 @@ Messenger e Instagram, con traspaso a humano en vivo, acciones sobre sus sistema
 
 ## Tabla de contenido
 
-- [En pocas palabras](#en-pocas-palabras)
+- [Resumen](#resumen)
 - [Capturas](#capturas)
 - [Funcionalidades](#funcionalidades)
   - [El asistente y su conocimiento](#el-asistente-y-su-conocimiento)
@@ -57,7 +57,7 @@ Messenger e Instagram, con traspaso a humano en vivo, acciones sobre sus sistema
 - [Estructura del repositorio](#estructura-del-repositorio)
 - [Documentación](#documentación)
 
-## En pocas palabras
+## Resumen
 
 | | |
 |---|---|
