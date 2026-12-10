@@ -8,7 +8,6 @@ SaaS multi-tenant con RAG: cada empresa sube su base de conocimiento y atiende p
 Messenger e Instagram, con traspaso a humano en vivo, acciones sobre sus sistemas y cobro por consumo.
 
 [![CI](https://github.com/IrvinSegura/PlataformaAtencionClientes/actions/workflows/ci.yml/badge.svg)](https://github.com/IrvinSegura/PlataformaAtencionClientes/actions/workflows/ci.yml)
-[![Calidad de respuestas](https://github.com/IrvinSegura/PlataformaAtencionClientes/actions/workflows/answer-quality.yml/badge.svg)](https://github.com/IrvinSegura/PlataformaAtencionClientes/actions/workflows/answer-quality.yml)
 ![Java 25](https://img.shields.io/badge/Java-25-ED8B00?logo=openjdk&logoColor=white)
 ![Spring Boot 4.1](https://img.shields.io/badge/Spring%20Boot-4.1-6DB33F?logo=springboot&logoColor=white)
 ![Spring Modulith](https://img.shields.io/badge/Spring%20Modulith-2.1-6DB33F?logo=spring&logoColor=white)
@@ -614,7 +613,8 @@ demo pública.
 La evaluación de calidad (`AnswerQualityEvaluationTest`) deja su reporte en `backend/target/eval/answer-quality.md` y
 la CI lo publica en el resumen de cada ejecución. En modo offline el umbral es 0.9 por métrica y hoy acierta los 12
 casos; el workflow semanal `answer-quality.yml` la corre contra Claude y necesita el secreto `ANTHROPIC_API_KEY` (y
-`VOYAGE_API_KEY` para embeddings reales).
+`VOYAGE_API_KEY` para embeddings reales). Sin la llave, la corrida semanal se salta con un aviso y una corrida manual
+falla diciendo qué secreto falta.
 
 La CI (`ci.yml`) corre backend, widget y panel, falla si `widget.js` supera 32 KB, corre los flujos de punta a punta
 después y guarda el reporte de Playwright si fallan.
